@@ -1,5 +1,5 @@
 # 공개 저장소: 평문 데이터·평문 화면은 올리지 않음 (2026-12-29)
-# 올리는 것: 잠금 화면 index.html(본문 암호문) · *.enc.json(암호문) · 차트 라이브러리
+# 올리는 것: 잠금 화면 index.html(본문 암호문) · *.enc.json(암호문) · 차트 라이브러리 · 글꼴 Pretendard(OFL)
 *
 !.gitignore
 !index.html
@@ -7,3 +7,5 @@
 !vendor/
 !vendor/lightweight-charts.standalone.production.js
 !vendor/lightweight-charts.LICENSE
+!vendor/PretendardVariable.woff2
+!vendor/Pretendard.LICENSE.txt
